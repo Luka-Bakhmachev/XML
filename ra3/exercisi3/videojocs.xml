@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="videojocs.xsl"?>
+<videojocs>
+    <joc>
+        <titol>The Legend of Zelda: Breath of the Wild</titol>
+        <plataforma>Nintendo Switch</plataforma>
+        <genere>Aventura</genere>
+        <any>2017</any>
+        <puntuacio>9.7</puntuacio>
+        <preu>59.99</preu>
+    </joc>
+    <joc>
+        <titol>Elden Ring</titol>
+        <plataforma>PlayStation 5</plataforma>
+        <genere>RPG</genere>
+        <any>2022</any>
+        <puntuacio>9.6</puntuacio>
+        <preu>69.99</preu>
+    </joc>
+    <joc>
+        <titol>Halo Infinite</titol>
+        <plataforma>Xbox Series X</plataforma>
+        <genere>Acció</genere>
+        <any>2021</any>
+        <puntuacio>8.2</puntuacio>
+        <preu>49.99</preu>
+    </joc>
+    <joc>
+        <titol>Cyberpunk 2077</titol>
+        <plataforma>PC</plataforma>
+        <genere>RPG</genere>
+        <any>2020</any>
+        <puntuacio>6.8</puntuacio>
+        <preu>29.99</preu>
+    </joc>
+    <joc>
+        <titol>EA Sports FC 26</titol>
+        <plataforma>PlayStation 5</plataforma>
+        <genere>Esports</genere>
+        <any>2025</any>
+        <puntuacio>5.4</puntuacio>
+        <preu>79.99</preu>
+    </joc>
+    <joc>
+        <titol>Flappy Bird Remake</titol>
+        <plataforma>Mòbil</plataforma>
+        <genere>Puzle</genere>
+        <any>2024</any>
+        <puntuacio>4.1</puntuacio>
+        <preu>0.00</preu>
+    </joc>
+    <joc>
+        <titol>Retro Arcade Classic</titol>
+        <plataforma>Arcade</plataforma> <genere>Estrategia</genere>
+        <any>1995</any>
+        <puntuacio>7.5</puntuacio>
+        <preu>4.99</preu>
+    </joc>
+</videojocs>
